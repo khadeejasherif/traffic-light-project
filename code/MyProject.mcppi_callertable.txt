@@ -1,0 +1,12 @@
+main
+	__CC2DW
+		____DoICP
+	en_west
+		Div_16x16_S
+			Div_16x16_S_L
+	en_south
+		Div_16x16_S
+			Div_16x16_S_L
+	Div_16x16_S
+		Div_16x16_S_L
+interrupt
